@@ -1,0 +1,54 @@
+:root {
+  --bg: #081e27;
+  --surface: #10313d;
+  --text: #f3fbfd;
+  --muted: #bdd2d8;
+  --accent: #ffc857;
+  --line: #356a78;
+}
+
+a:hover {
+  color: #ffe4a0;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 0;
+}
+
+.site-header::after {
+  --square: 16px;
+  --repeat: calc(2 * var(--square));
+  content: "";
+  display: block;
+  height: var(--repeat);
+  background: repeating-conic-gradient(var(--accent) 0% 25%, #000 0% 50%);
+  background-size: var(--repeat) var(--repeat);
+}
+
+h1 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: clamp(1.7rem, 7.5vw, 3.75rem);
+}
+
+.card {
+  background: linear-gradient(145deg, #173e4a, var(--surface));
+  border-color: var(--line);
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.card ul {
+  padding-inline-start: 1.25em;
+}
+
+.card li + li {
+  margin-top: 0.35em;
+}
+
+.skip-link {
+  color: var(--bg);
+}

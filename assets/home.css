@@ -221,3 +221,31 @@ footer {
     padding-top: 28px;
   }
 }
+
+.taxi-license-card {
+  padding-bottom: 38px;
+  background: linear-gradient(145deg, #173e4a, #10313d);
+  border-color: #356a78;
+}
+
+.taxi-license-card::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 24px;
+  background: repeating-conic-gradient(#ffc857 0% 25%, #000 0% 50%);
+  background-size: 24px 24px;
+}
+
+.taxi-license-card h3 a {
+  color: #f3fbfd;
+  overflow-wrap: anywhere;
+}
+
+.taxi-license-card h3 span {
+  color: #ffc857;
+}
+
+.taxi-license-card p {
+  color: #bdd2d8;
+}
